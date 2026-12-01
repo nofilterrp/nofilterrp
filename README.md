@@ -34,4 +34,22 @@ NoFilter RP is an English-language roleplay server for FiveM (GTA V on PC). It i
 
 New to FiveM? The [beginner's guide](https://nofilterrp.com/guide/) and [how to join](https://nofilterrp.com/join/) pages cover everything from installing FiveM to your first hour.
 
+## Guides
+
+Every page of the website, as Markdown:
+
+- [Server info](docs/server-info.md): the canonical facts and recent updates
+- [How to join](docs/join.md): install FiveM, connect, default keys, connection fixes
+- [Beginner's guide](docs/guide.md): what FiveM roleplay is and your first hour
+- [Rules](docs/rules.md): the eight house rules and RP terms explained
+- [Jobs](docs/jobs.md): fishing, hunting, mining, shifts, businesses
+- [Play solo](docs/solo.md): what works when few players are online
+- [Civilian RP](docs/civilian.md): a week of civilian life in the city
+- [Businesses](docs/business.md): the four player-run places, menus and pay
+- [Nightlife](docs/nightlife.md): club nights at Bahama Mamas
+- [The phone](docs/phone.md): every app on the city phone
+- [Police and EMS](docs/police-ems.md): joining, pay and tools, no whitelist
+- [Opening Night](docs/opening-night.md): schedule and Founders
+- [Videos](docs/videos.md): trailer and clips from the live server
+
 NoFilter RP is not connected to servers with similar names, such as UnFilteredRP. It is a fan-run community server and is not affiliated with Rockstar Games or Take-Two Interactive.
