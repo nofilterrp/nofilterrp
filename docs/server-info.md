@@ -16,7 +16,7 @@ NoFilter RP server facts
 - Slots: 48, no queue
 - Opening Night: Saturday 12 December 2026, 20:00 UTC; car meet at Legion Square at 21:00
 - Paid perks: None. No store, no paid ranks, no paid cars.
-- Police and EMS: Hiring, no whitelist
+- Police and EMS: Hiring; EMS no whitelist, police by short application
 - Server code: m4qm4eq · cfx.re/join/m4qm4eq
 - Discord: discord.gg/nfrp
 - Videos: Real footage from the live server; YouTube, TikTok and Instagram as @nofilterrp

@@ -1,11 +1,11 @@
-# Police and EMS, no whitelist
+# Police and EMS
 
-The city is hiring its first officers and medics before Opening Night. Updated 30 November 2026.
+The city is hiring its first officers and medics before Opening Night. EMS has no whitelist; police takes a short application. Updated 2 December 2026.
 
 ## How to join
 
-- Join the Discord and pick Police or EMS on the welcome screen. That opens the department's channel.
-- Say hello there. No form, no interview, no whitelist. Tell us your character's name and when you usually play.
+- EMS: join the Discord and pick EMS on the welcome screen, then say hello in #ems with your character's name and when you usually play. No whitelist.
+- Police: open a ticket in #open-a-ticket on Discord and choose Apply for a job. Tell us about your character and any RP experience, then have a short chat with staff. New officers start as recruits.
 - Staff set up the first hires while the departments are new. Once a department has a Chief, the Chief hires and promotes.
 - Clock in at a duty desk in game. You're paid every 10 minutes while you're on duty.
 
@@ -43,7 +43,7 @@ When two or more medics are on duty, players can't check themselves in: the doct
 
 ### Do I need experience?
 
-No. If you've never played police in RP, say so in the channel and ride with someone first.
+No. If you've never played police or EMS in RP, say so when you apply or in #ems, and ride with someone first.
 
 ### Is it serious RP?
 

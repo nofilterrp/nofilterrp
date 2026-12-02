@@ -42,7 +42,7 @@ The job centre for other work, plus your ID card and licences, in Rockford Hills
 
 ### Police and EMS
 
-No whitelist, and both departments are hiring their first members. Stations, pay, 911 calls and how to join are on the police and EMS page.
+Both departments are hiring their first members: EMS has no whitelist, police takes a short application. Stations, pay, 911 calls and how to join are on the police and EMS page.
 
 ## Spending it
 
