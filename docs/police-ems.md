@@ -15,7 +15,7 @@ You can hold one job at a time, so going on duty as an officer means leaving you
 
 How policing works on NoFilter RP
 
-- Stations: Duty desks at Mission Row, Paleto Bay and Sandy Shores. LSPD, the Sheriff's office and State Police share one rank ladder.
+- Stations: One department at launch: every officer joins the LSPD, which covers the whole map. Duty desks at Mission Row, Paleto Bay and Sandy Shores. The Sheriff's office and State Police open once the LSPD has grown.
 - Pay: $400 a paycheck as a recruit, up to $650 as Chief, every 10 minutes on duty.
 - Calls: 911 from any player's phone, plus automatic alerts for gunshots, explosions and carjackings. An officer-down alert reaches police and EMS.
 - On a stop: Handcuffs, escort, put someone in a vehicle, search, seize cash.
